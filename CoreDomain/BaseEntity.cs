@@ -12,5 +12,13 @@ namespace CoreDomain
         public DateTime CreatedTime { get; set; }
         public DateTime? UpdatedTime { get; set; }//? null geçilebılır alan denir
         public DateTime? DeletedTime { get; set; }
+        public BaseEntity()
+        {
+                Id= default(TId);//default(TId) = TId türünün varsayılan değerini döndürür. Örneğin, int türü için 0, string türü için null vb.
+        }
+        public BaseEntity(TId id)
+        {
+            Id = id;
+        }
     }
 }

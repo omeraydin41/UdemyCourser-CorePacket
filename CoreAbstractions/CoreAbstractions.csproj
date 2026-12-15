@@ -9,4 +9,12 @@
     <PackageOutputPath>../../Packet</PackageOutputPath>
   </PropertyGroup>
 
+  <ItemGroup>
+    <PackageReference Include="CoreDomain" Version="3.0.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\CoreDomain\CoreDomain.csproj" />
+  </ItemGroup>
+
 </Project>
